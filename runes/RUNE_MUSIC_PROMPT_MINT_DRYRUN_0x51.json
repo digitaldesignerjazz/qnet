@@ -1,0 +1,17 @@
+{
+  "opcode": "0x51",
+  "name": "RUNE_MUSIC_PROMPT_MINT",
+  "version": "0.1",
+  "rune_id": "dryrun-0x51-12c7b059",
+  "timestamp": "2026-12-06T01:08:04Z",
+  "parameters": {
+    "prompt_hash": "2ce970bb5460e8f6b91af2a115b243b00dcdb2e2a7f0681a26be2a7dc77bf2ce",
+    "style_tags": "cinematic dark electronic, 82 BPM, ethereal female vocals",
+    "generation_proof": "dry-run-reference-only"
+  },
+  "signatures": {
+    "netbird_signature": "DRY_RUN_PLACEHOLDER",
+    "kyber_signature": "DRY_RUN_PLACEHOLDER"
+  },
+  "status": "signed-ready"
+}
