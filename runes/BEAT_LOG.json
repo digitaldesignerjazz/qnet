@@ -1,8 +1,8 @@
 {
-  "timestamp_berlin": "2026-12-07T12:05:26+01:00",
-  "bmt": "12:05:26",
-  "swatch_beat": "@503",
+  "timestamp_berlin": "2026-12-07T13:06:18.552250+01:00",
+  "bmt": "13:06:18",
+  "swatch_beat": "@546",
   "beat_duration_seconds": 86.4,
-  "remaining_beats_to_midnight": 497,
-  "percent_day_remaining": 49.7
+  "remaining_beats_to_midnight": 454,
+  "percent_day_remaining": 45.4
 }
